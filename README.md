@@ -95,8 +95,8 @@
 
 BPMN 编辑**结构上完成**前必须通过校验，推荐顺序：
 
-1. **Flowable Modeler / Design**：直接点击 Validate 按钮（最推荐）。
-2. **无 Modeler 时**：用 `BpmnXMLConverter` 在 Java 测试中解析：
+1. **Bpmn Modeler**：进入[bpmn-js](https://demo.bpmn.io/)官方网站导入xml文件（最推荐）。
+2. **无 Modeler 时**：使用 Flowable 提供的 `BpmnXMLConverter` 在 Java 测试中解析：
    ```java
    BpmnXMLConverter converter = new BpmnXMLConverter();
    BpmnModel model = converter.convertToBpmnModel(
